@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hangul Audio</title>
+<style>body{font-family:sans-serif;text-align:center;padding:40px 20px;background:#FFF7EC;color:#1F3A5F}
+button{font-size:22px;padding:18px 40px;border:0;border-radius:16px;background:#E86A5A;color:#fff;cursor:pointer}
+h1{font-size:28px}</style></head><body>
+<h1 id="t">🔊 Listen</h1><button id="b">▶ Play sound</button>
+<script src="audio-data.js"></script>
+<script>
+const s=new URLSearchParams(location.search).get('s');
+const names={giyeok:'ㄱ 기역 · 곰',nieun:'ㄴ 니은 · 나비',digeut:'ㄷ 디귿 · 다리',rieul:'ㄹ 리을 · 라면','family-words':'Words we use at home'};
+document.getElementById('t').textContent=names[s]||'Hangul Audio';
+let a;
+function play(){ if(!AUDIO[s])return; a=new Audio('data:audio/mpeg;base64,'+AUDIO[s]); a.play(); }
+document.getElementById('b').onclick=play;
+</script></body></html>
