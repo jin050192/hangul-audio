@@ -8,7 +8,7 @@ h1{font-size:28px}</style></head><body>
 <script src="audio-data.js"></script>
 <script>
 const s=new URLSearchParams(location.search).get('s');
-const names={giyeok:'ㄱ 기역 · 곰',nieun:'ㄴ 니은 · 나비',digeut:'ㄷ 디귿 · 다리',rieul:'ㄹ 리을 · 라면','family-words':'Words we use at home'};
+const names={"giyeok": "ㄱ 기역 · 곰", "nieun": "ㄴ 니은 · 나비", "digeut": "ㄷ 디귿 · 다리", "rieul": "ㄹ 리을 · 라면", "mieum": "ㅁ 미음 · 모자", "bieup": "ㅂ 비읍 · 바다", "siot": "ㅅ 시옷 · 사과", "ieung": "ㅇ 이응 · 오이", "jieut": "ㅈ 지읒 · 자동차", "chieut": "ㅊ 치읓 · 치즈", "kieuk": "ㅋ 키읔 · 코끼리", "tieut": "ㅌ 티읕 · 토끼", "pieup": "ㅍ 피읖 · 포도", "hieut": "ㅎ 히읗 · 호랑이", "v-a": "ㅏ 아 · 아기", "v-ya": "ㅑ 야 · 야구", "v-eo": "ㅓ 어 · 어머니", "v-yeo": "ㅕ 여 · 여우", "v-o": "ㅗ 오 · 오리", "v-yo": "ㅛ 요 · 요리", "v-u": "ㅜ 우 · 우유", "v-yu": "ㅠ 유 · 유리", "v-eu": "ㅡ 으 · 음식", "v-i": "ㅣ 이 · 이름", "family-words": "Words we use at home", "numbers": "Counting in Korean"};
 document.getElementById('t').textContent=names[s]||'Hangul Audio';
 let a;
 function play(){ if(!AUDIO[s])return; a=new Audio('data:audio/mpeg;base64,'+AUDIO[s]); a.play(); }
